@@ -40,7 +40,7 @@
 
 ## D-DESIGN — Endpoints, Storage, Search & Portal (2026-12-06 — Awaiting Owner Input 6)
 
-- **Approval state:** Pending owner design approval (`IDEA-LOG.md` remains `project-created` until Owner Input 6 approves this endpoint table & portal design).
+- **Approval state:** **Approved by owner (2026-12-06):** `"Approve both Phase 3 and Phase 5 designs"`. (`IDEA-LOG.md` moved to `design-approved`).
 
 ### Endpoints (`/v1`, CORS `*`, standard envelope `{ status, count, meta, data }`)
 
@@ -64,4 +64,4 @@
 
 ### Portal Pages (`CONVENTIONS.md`)
 - Prerendered static routes: `/`, `/docs`, `/playground`, `/guides`, `/status`, `/about` (`sync-identity.js`).
-- **Owner sign-off:** _Pending owner approval (`Owner input 6`)._
+- **Owner sign-off:** Approved by owner on `2026-12-06` (`"Approve both Phase 3 and Phase 5 designs"`).
