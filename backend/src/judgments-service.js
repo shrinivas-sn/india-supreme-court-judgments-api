@@ -98,6 +98,15 @@ function stripPublicRecord(rec) {
   return pub;
 }
 
+/** CONVENTIONS: an unknown enum-like value is a 404 that lists the valid values. */
+function unknownValue(name, value, valid) {
+  return new ApiError(404, `UNKNOWN_${name.toUpperCase()}`, `Unknown ${name} '${String(value).slice(0, 64)}'. Valid values: ${valid.join(', ')}.`, {
+    valid_values: valid,
+  });
+}
+
+const LANGUAGE_CODES = ['ASM', 'BEN', 'ENG', 'GAR', 'GUJ', 'HIN', 'KAN', 'KAS', 'KHA', 'KOK', 'MAL', 'MAR', 'NEP', 'ORI', 'PUN', 'SAN', 'TAM', 'TEL', 'URD'];
+
 function createJudgmentsService({ dataDir = DEFAULT_DATA_DIR } = {}) {
   const years = readJson(path.join(dataDir, 'years.json'));
   const judges = readJson(path.join(dataDir, 'judges.json'));
@@ -160,6 +169,7 @@ function createJudgmentsService({ dataDir = DEFAULT_DATA_DIR } = {}) {
     const qFold = q ? normFold(q) : null;
     const benchFold = bench ? normFold(bench) : null;
     const langUp = language ? language.toUpperCase() : null;
+    if (langUp && !LANGUAGE_CODES.includes(langUp)) throw unknownValue('language', language, LANGUAGE_CODES);
     const fromYr = from ? Number(from.slice(0, 4)) - 1 : null; // SCR volume year can trail decision year by 1
     const toYr = to ? Number(to.slice(0, 4)) + 1 : null;
 

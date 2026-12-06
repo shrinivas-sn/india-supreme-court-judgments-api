@@ -46,6 +46,23 @@ test('known-truth Supreme Court judgments across 3 decades (1950, 1990, 2024)', 
     assert.equal(j3.body.data.nc_display, '2024INSC735');
     assert.equal(j3.body.data.decision_date, '2024-09-25');
     assert.match(j3.body.data.petitioner, /VIJAY SINGH/);
+    assert.equal(j3.body.data.author_judge, 'BELA M. TRIVEDI');
+    assert.equal(j3.body.data.coram, 'BELA M. TRIVEDI, SATISH CHANDRA SHARMA');
+
+    // Landmark cases: dates and bench sizes as widely reported.
+    for (const [id, party, date, bench] of [
+      ['1973INSC91', /KESAVANANDA BHARATI/, '1973-04-24', 13],
+      ['1978INSC16', /MANEKA GANDHI/, '1978-01-25', 7],
+      ['1997INSC604', /VISHAKA/, '1997-08-13', 3],
+      ['2017INSC801', /PUTTASWAMY/, '2017-08-24', 9],
+      ['2018INSC790', /NAVTEJ SINGH JOHAR/, '2018-09-06', 5],
+    ]) {
+      const { data } = (await getJson(url, `/v1/judgments/${id}`)).body;
+      assert.match(data.title, party);
+      assert.equal(data.decision_date, date);
+      assert.equal(data.bench_size, `${bench} Judges`);
+      assert.equal(data.coram.split(',').length, bench, `${id}: ${data.coram}`);
+    }
   } finally {
     await new Promise((r) => server.close(r));
   }
@@ -110,6 +127,15 @@ test('validation returns 400 on bad year/dates/limit/hostile params, 404 on unkn
       const res = await getJson(url, bad);
       assert.equal(res.status, 400, bad);
       assert.equal(res.body.success, false);
+    }
+
+    for (const [path404, code] of [
+      ['/v1/judgments?language=XXX', 'UNKNOWN_LANGUAGE'],
+    ]) {
+      const res = await getJson(url, path404);
+      assert.equal(res.status, 404, path404);
+      assert.equal(res.body.error.code, code);
+      assert.match(res.body.error.message, /Valid values: /);
     }
 
     const notFound = await getJson(url, '/v1/judgments/1999_999_999_999');

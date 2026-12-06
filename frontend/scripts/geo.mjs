@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { COUNTS } from '../src/generated/counts.js';
 import { API_ENDPOINTS } from '../src/content/apiReference.js';
 import { ATTRIBUTION, SITE_NAME } from '../src/content/site.js';
 
@@ -11,7 +12,7 @@ export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Keyless JSON REST API indexing 38,415 Indian Supreme Court judgment metadata records (1950–2026).`,
+    `> Keyless JSON REST API indexing ${COUNTS.judgments} Indian Supreme Court judgment metadata records (${COUNTS.first_year}–${COUNTS.last_year}).`,
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,
@@ -64,7 +65,11 @@ export function buildOpenApiSpec(siteUrl) {
             },
           },
           ...(hasParams ? { 400: { description: 'Validation error (`INVALID_PARAM`)' } } : {}),
-          ...(hasLookup ? { 404: { description: 'Judgment not found (`NOT_FOUND`)' } } : {}),
+          ...(hasLookup
+            ? { 404: { description: 'Judgment not found (`NOT_FOUND`)' } }
+            : hasParams
+              ? { 404: { description: 'Unknown filter value (`UNKNOWN_*`), with the valid values' } }
+              : {}),
           ...(isV1 ? { 429: { description: 'Rate limit exceeded (`RATE_LIMITED`: 100 req / 15 min / IP)' } } : {}),
         },
       },
@@ -76,7 +81,7 @@ export function buildOpenApiSpec(siteUrl) {
     info: {
       title: SITE_NAME,
       version: '1.0.0',
-      description: 'Keyless REST API indexing Supreme Court of India judgment metadata (1950–2026) with official PDF links.',
+      description: `Keyless REST API indexing Supreme Court of India judgment metadata (${COUNTS.first_year}–${COUNTS.last_year}) with official PDF links.`,
       contact: {
         name: IDENTITY.person.name,
         url: `${portalBase}/about#contact`,

@@ -7,6 +7,6 @@
     "Judicial researchers and empirical court analysts",
     "Journalists, students, and civic open-data projects"
   ],
-  "howMade": "A bi-monthly ingest checks AWS Open Data Parquet ETags, extracts case numbers and bench sizes from eCourts metadata, builds lowercase search indices, and writes year-sharded JSON under CC-BY-4.0.",
+  "howMade": "A bi-monthly ingest checks AWS Open Data Parquet ETags, extracts case numbers, full bench names and the authoring judge from eCourts metadata, builds lowercase search indices, and writes year-sharded JSON under CC-BY-4.0.",
   "updated": "2026-12-06"
 }

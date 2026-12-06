@@ -3,11 +3,11 @@
     "source": "Indian Supreme Court Judgments (AWS Open Data, Dattam Labs, from eCourts)",
     "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts.",
     "source_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
-    "fetched_at": "2026-12-06T16:46:44.438Z",
+    "fetched_at": "2026-12-06T17:35:48.531Z",
     "counts": {
       "years": 77,
       "judgments": 38415,
-      "judges": 283
+      "judges": 291
     }
   },
   "years": [
@@ -323,83 +323,83 @@
   "judges": [
     {
       "name": "ARIJIT PASAYAT",
-      "count": 1966
+      "count": 2313
     },
     {
       "name": "K. RAMASWAMY",
-      "count": 1806
+      "count": 2029
     },
     {
       "name": "S.B. SINHA",
-      "count": 1538
-    },
-    {
-      "name": "G.B. PATTANAIK",
-      "count": 714
-    },
-    {
-      "name": "P.B. GAJENDRAGADKAR",
-      "count": 714
-    },
-    {
-      "name": "D.Y. CHANDRACHUD",
-      "count": 670
+      "count": 1805
     },
     {
       "name": "J.C. SHAH",
-      "count": 619
+      "count": 1539
     },
     {
-      "name": "DIPAK MISRA",
-      "count": 546
+      "name": "G.B. PATTANAIK",
+      "count": 1042
     },
     {
-      "name": "M.R. SHAH",
-      "count": 546
+      "name": "K.N. WANCHOO",
+      "count": 1011
+    },
+    {
+      "name": "P.B. GAJENDRAGADKAR",
+      "count": 995
+    },
+    {
+      "name": "M. HIDAYATULLAH",
+      "count": 963
     },
     {
       "name": "P. SATHASIVAM",
-      "count": 480
+      "count": 936
     },
     {
-      "name": "KULDIP SINGH",
-      "count": 430
+      "name": "D.Y. CHANDRACHUD",
+      "count": 889
+    },
+    {
+      "name": "M.R. SHAH",
+      "count": 835
+    },
+    {
+      "name": "DIPAK MISRA",
+      "count": 787
+    },
+    {
+      "name": "S.M. SIKRI",
+      "count": 777
     },
     {
       "name": "K. SUBBA RAO",
-      "count": 414
+      "count": 776
     },
     {
-      "name": "S. RAJENDRA BABU",
-      "count": 409
+      "name": "V. RAMASWAMI",
+      "count": 734
     },
     {
-      "name": "T.S. THAKUR",
-      "count": 398
+      "name": "MARKANDEY KATJU",
+      "count": 717
     },
     {
-      "name": "A.K. SIKRI",
-      "count": 396
+      "name": "S.H. KAPADIA",
+      "count": 656
     },
     {
-      "name": "BHUVNESHWAR PRASAD SINHA",
-      "count": 387
+      "name": "MUKUNDAKAM SHARMA",
+      "count": 644
     },
     {
-      "name": "A.S. ANAND",
-      "count": 381
+      "name": "K.S. HEGDE",
+      "count": 643
     },
     {
-      "name": "A.N. RAY",
-      "count": 363
-    },
-    {
-      "name": "B.P. JEEVAN REDDY",
-      "count": 358
-    },
-    {
-      "name": "R.V. RAVEENDRAN",
-      "count": 352
+      "name": "A.N. GROVER",
+      "count": 612
     }
   ],
   "judgments": [
@@ -443,8 +443,8 @@
       "title": "COLLECTOR OF CENTRAL EXCISE, CALCUTTA versus BERGER PAINTS INDIA LTD.",
       "petitioner": "COLLECTOR OF CENTRAL EXCISE, CALCUTTA",
       "respondent": "BERGER PAINTS INDIA LTD.",
-      "coram": "SABYASACHI MUKHERJI",
-      "author_judge": null,
+      "coram": "SABYASACHI MUKHERJI, M.M. PUNCHHI",
+      "author_judge": "SABYASACHI MUKHERJI",
       "bench_size": "2 Judges",
       "citation": "[1990] 1 S.C.R. 1027",
       "disposal_nature": "Disposed off",
@@ -471,8 +471,8 @@
       "title": "VIJAY SINGH @ VIJAY KR. SHARMA versus THE STATE OF BIHAR",
       "petitioner": "VIJAY SINGH @ VIJAY KR. SHARMA",
       "respondent": "THE STATE OF BIHAR",
-      "coram": "BELA M. TRIVEDI",
-      "author_judge": null,
+      "coram": "BELA M. TRIVEDI, SATISH CHANDRA SHARMA",
+      "author_judge": "BELA M. TRIVEDI",
       "bench_size": "2 Judges",
       "citation": "[2024] 10 S.C.R. 108",
       "disposal_nature": "Disposed off",
@@ -498,8 +498,8 @@
       "title": "VASHIST NARAYAN KUMAR versus STATE OF BIHAR & ORS.",
       "petitioner": "VASHIST NARAYAN KUMAR",
       "respondent": "STATE OF BIHAR & ORS.",
-      "coram": "J.K. MAHESHWARI",
-      "author_judge": null,
+      "coram": "J.K. MAHESHWARI, K.V. VISWANATHAN",
+      "author_judge": "J.K. MAHESHWARI",
       "bench_size": "2 Judges",
       "citation": "[2024] 1 S.C.R. 1",
       "disposal_nature": "Appeal(s) allowed",
@@ -527,8 +527,8 @@
       "title": "MARY PUSHPAM versus TELVI CURUSUMARY & ORS.",
       "petitioner": "MARY PUSHPAM",
       "respondent": "TELVI CURUSUMARY & ORS.",
-      "coram": "VIKRAM NATH",
-      "author_judge": null,
+      "coram": "VIKRAM NATH, RAJESH BINDAL",
+      "author_judge": "VIKRAM NATH",
       "bench_size": "2 Judges",
       "citation": "[2024] 1 S.C.R. 11",
       "disposal_nature": "Appeal(s) allowed",
@@ -553,8 +553,8 @@
       "title": "DBS BANK LIMITED SINGAPORE versus RUCHI SOYA INDUSTRIES LIMITED AND ANOTHER",
       "petitioner": "DBS BANK LIMITED SINGAPORE",
       "respondent": "RUCHI SOYA INDUSTRIES LIMITED AND ANOTHER",
-      "coram": "SANJIV KHANNA",
-      "author_judge": null,
+      "coram": "SANJIV KHANNA, SARASA VENKATANARAYANA BHATTI",
+      "author_judge": "SANJIV KHANNA",
       "bench_size": "2 Judges",
       "citation": "[2024] 1 S.C.R. 114",
       "disposal_nature": "Matter referred to larger bench",
@@ -579,8 +579,8 @@
       "title": "BHARTI AIRTEL LIMITED AND ANOTHER versus VIJAYKUMAR V. IYER AND OTHERS",
       "petitioner": "BHARTI AIRTEL LIMITED AND ANOTHER",
       "respondent": "VIJAYKUMAR V. IYER AND OTHERS",
-      "coram": "SANJIV KHANNA",
-      "author_judge": null,
+      "coram": "SANJIV KHANNA, SARASA VENKATANARAYANA BHATTI",
+      "author_judge": "SANJIV KHANNA",
       "bench_size": "2 Judges",
       "citation": "[2024] 1 S.C.R. 140",
       "disposal_nature": "Dismissed",
@@ -605,8 +605,8 @@
       "title": "VISHAL TIWARI versus UNION OF INDIA & ORS",
       "petitioner": "VISHAL TIWARI",
       "respondent": "UNION OF INDIA & ORS",
-      "coram": "D.Y. CHANDRACHUD",
-      "author_judge": null,
+      "coram": "D.Y. CHANDRACHUD, J.B. PARDIWALA, MANOJ MISRA",
+      "author_judge": "D.Y. CHANDRACHUD",
       "bench_size": "3 Judges",
       "citation": "[2024] 1 S.C.R. 171",
       "disposal_nature": "Disposed off",
@@ -631,8 +631,8 @@
       "title": "RADHEY SHYAM YADAV & ANR. ETC. versus STATE OF U.P. & ORS.",
       "petitioner": "RADHEY SHYAM YADAV & ANR. ETC.",
       "respondent": "STATE OF U.P. & ORS.",
-      "coram": "J.K. MAHESHWARI",
-      "author_judge": null,
+      "coram": "J.K. MAHESHWARI, K.V. VISWANATHAN",
+      "author_judge": "J.K. MAHESHWARI",
       "bench_size": "2 Judges",
       "citation": "[2024] 1 S.C.R. 21",
       "disposal_nature": null,
@@ -657,8 +657,8 @@
       "title": "STATE OF UTTAR PRADESH & ORS versus ASSOCIATION OF RETIRED SUPREME COURT AND HIGH COURT JUDGES AT ALLAHABAD & ORS",
       "petitioner": "STATE OF UTTAR PRADESH & ORS",
       "respondent": "ASSOCIATION OF RETIRED SUPREME COURT AND HIGH COURT JUDGES AT ALLAHABAD & ORS",
-      "coram": "D.Y. CHANDRACHUD",
-      "author_judge": null,
+      "coram": "D.Y. CHANDRACHUD, J.B. PARDIWALA, MANOJ MISRA",
+      "author_judge": "D.Y. CHANDRACHUD",
       "bench_size": "3 Judges",
       "citation": "[2024] 1 S.C.R. 211",
       "disposal_nature": null,
@@ -685,8 +685,8 @@
       "title": "SATISH P. BHATT versus  STATE OF MAHARASHTRA & ANR",
       "petitioner": "SATISH P. BHATT",
       "respondent": "STATE OF MAHARASHTRA & ANR",
-      "coram": "VIKRAM NATH",
-      "author_judge": null,
+      "coram": "VIKRAM NATH, RAJESH BINDAL",
+      "author_judge": "VIKRAM NATH",
       "bench_size": "2 Judges",
       "citation": "[2024] 1 S.C.R. 241",
       "disposal_nature": "Dismissed",
@@ -713,8 +713,8 @@
       "title": "NEERAJ SHARMA versus STATE OF CHHATTISGARH",
       "petitioner": "NEERAJ SHARMA",
       "respondent": "STATE OF CHHATTISGARH",
-      "coram": "SUDHANSHU DHULIA",
-      "author_judge": null,
+      "coram": "SUDHANSHU DHULIA, SATISH CHANDRA SHARMA",
+      "author_judge": "SUDHANSHU DHULIA",
       "bench_size": "2 Judges",
       "citation": "[2024] 1 S.C.R. 40",
       "disposal_nature": "Case Partly allowed",

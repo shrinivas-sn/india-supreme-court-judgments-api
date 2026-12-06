@@ -30,6 +30,7 @@ function extractRawHtmlFields(rawHtml) {
   const citMatch = /<span class=['"]escrText['"]>([\s\S]*?)<\/span>/i.exec(html);
   const cnrMatch = /id=['"]cnr['"]\s+value=['"]?([A-Z0-9]+)['"]?/i.exec(html);
   const coramMatch = /<strong>\s*Coram\s*:\s*([\s\S]*?)<\/strong>/i.exec(html);
+  const authorMatch = coramMatch ? /([^,<>]+)<sup[^>]*data-tooltip=["']Author["']/i.exec(coramMatch[1]) : null;
   const dateMatch = /Decision Date\s*:\s*<\/span>\s*<font[^>]*>([\s\S]*?)<\/font>/i.exec(html);
   const caseNoMatch = /Case No\s*:\s*<\/span>\s*<font[^>]*>([\s\S]*?)<\/font>/i.exec(html);
   const dispMatch = /Disposal Nature\s*:\s*<\/span>\s*<font[^>]*>([\s\S]*?)<\/font>/i.exec(html);
@@ -47,7 +48,8 @@ function extractRawHtmlFields(rawHtml) {
     title: partiesStrong ? `${stripTags(partiesStrong[1])} versus ${stripTags(partiesStrong[2])}` : titleMatch ? stripTags(titleMatch[1]) : null,
     petitioner: partiesStrong ? stripTags(partiesStrong[1]) : null,
     respondent: partiesStrong ? stripTags(partiesStrong[2]) : null,
-    coram: coramMatch ? stripTags(coramMatch[1]) : null,
+    coram: coramMatch ? stripTags(coramMatch[1].replace(/<sup[\s\S]*?<\/sup>/gi, "")) : null,
+    author_judge: authorMatch ? stripTags(authorMatch[1]) : null,
     citation: citMatch ? stripTags(citMatch[1]) : null,
     cnr: cnrMatch ? cnrMatch[1].trim() : null,
     decision_date: dateMatch ? stripTags(dateMatch[1]) : null,
@@ -82,8 +84,9 @@ function parseJudgmentMetadata(raw, sourceKey = "") {
     title: raw.title || extracted.title || null,
     petitioner: raw.petitioner || extracted.petitioner || null,
     respondent: raw.respondent || extracted.respondent || null,
-    coram: raw.judge || extracted.coram || null,
-    author_judge: raw.author_judge || null,
+    // The source's `judge` column holds only the first name; the page lists the whole bench.
+    coram: extracted.coram || raw.judge || null,
+    author_judge: raw.author_judge || extracted.author_judge || null,
     bench_size: extracted.bench_size || null,
     citation: raw.citation || extracted.citation || null,
     disposal_nature: raw.disposal_nature || extracted.disposal_nature || null,

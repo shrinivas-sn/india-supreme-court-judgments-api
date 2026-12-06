@@ -1,8 +1,9 @@
+import { COUNTS } from '../generated/counts.js';
 export const API_ENDPOINTS = [
   {
     method: 'GET',
     path: '/v1/judgments',
-    summary: 'Search and filter 38,415 Supreme Court judgment metadata records across 1950–2026.',
+    summary: `Search and filter ${COUNTS.judgments} Supreme Court judgment metadata records across ${COUNTS.first_year}–${COUNTS.last_year}.`,
     query: 'q, year, from (YYYY-MM-DD), to (YYYY-MM-DD), bench, language, limit (default 20, max 100), offset',
     example: '/v1/judgments?year=2024&language=ENG&limit=10',
     parameters: [
@@ -27,7 +28,7 @@ export const API_ENDPOINTS = [
   {
     method: 'GET',
     path: '/v1/years',
-    summary: 'List all 77 judgment years (1950–2026) with per-year record counts.',
+    summary: `List all ${COUNTS.years} judgment years (${COUNTS.first_year}–${COUNTS.last_year}) with per-year record counts.`,
     query: 'None',
     example: '/v1/years',
     parameters: [],

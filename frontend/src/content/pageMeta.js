@@ -1,10 +1,11 @@
+import { COUNTS } from '../generated/counts.js';
 import { GUIDES } from './guidesData.js';
 
 export const PAGE_META = {
   home: {
-    title: 'India Supreme Court Judgments API | 1950–2026 Metadata',
+    title: `India Supreme Court Judgments API | ${COUNTS.first_year}–${COUNTS.last_year} Metadata`,
     description:
-      'Keyless REST API indexing 38,415 Supreme Court of India judgment metadata records (1950–2026) with links to official judgment PDFs.',
+      `Keyless REST API indexing ${COUNTS.judgments} Supreme Court of India judgment metadata records (${COUNTS.first_year}–${COUNTS.last_year}) with links to official judgment PDFs.`,
   },
   docs: {
     title: 'API Docs | India Supreme Court Judgments API',
@@ -24,7 +25,7 @@ export const PAGE_META = {
   status: {
     title: 'Dataset Status | India Supreme Court Judgments API',
     description:
-      'Inspect total judgment counts, year span (1950–2026), judge directory size, and live /health status.',
+      `Inspect total judgment counts, year span (${COUNTS.first_year}–${COUNTS.last_year}), judge directory size, and live /health status.`,
   },
   about: {
     title: 'About | India Supreme Court Judgments API',

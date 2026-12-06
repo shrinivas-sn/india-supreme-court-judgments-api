@@ -1,3 +1,4 @@
+import { COUNTS } from '../generated/counts.js';
 export const GUIDES = [
   {
     id: 'searching-supreme-court-judgments-by-year-bench-and-citation',
@@ -6,7 +7,7 @@ export const GUIDES = [
     date: '2026-12-06',
     readTime: '3 min read',
     summary:
-      'Filter 38,415 Supreme Court judgment records (1950–2026) by party name, date window, bench judge, language, or neutral citation.',
+      `Filter ${COUNTS.judgments} Supreme Court judgment records (${COUNTS.first_year}–${COUNTS.last_year}) by party name, date window, bench judge, language, or neutral citation.`,
     sections: [
       {
         heading: 'Lookup by path ID or neutral citation',
