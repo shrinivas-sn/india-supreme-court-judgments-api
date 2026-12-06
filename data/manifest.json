@@ -1,0 +1,468 @@
+{
+  "keys": {
+    "metadata/parquet/year=1950/metadata.parquet": {
+      "etag": "\"79c7e055461ef1079e4afbc14fbdf294\"",
+      "size": 60343,
+      "count": 43,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1951/metadata.parquet": {
+      "etag": "\"e9fea03e57c1551445d0f17d936f98da\"",
+      "size": 85845,
+      "count": 66,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1952/metadata.parquet": {
+      "etag": "\"693ccb6d37d9b93490d4b0a18b8f7ed4\"",
+      "size": 129660,
+      "count": 106,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1953/metadata.parquet": {
+      "etag": "\"b691dc0cded0cf43df82994db8ba88cb\"",
+      "size": 157920,
+      "count": 132,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1954/metadata.parquet": {
+      "etag": "\"39efc98ee708f8dbc142d8ca6793d243\"",
+      "size": 202216,
+      "count": 174,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1955/metadata.parquet": {
+      "etag": "\"997f01347bf0e26fa926da78ebe16009\"",
+      "size": 207350,
+      "count": 177,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1956/metadata.parquet": {
+      "etag": "\"2effd452fbfe7a49c8eac1aad7f9694b\"",
+      "size": 102049,
+      "count": 83,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1957/metadata.parquet": {
+      "etag": "\"e620ef78886b17988e4b7cf34e1de20e\"",
+      "size": 160867,
+      "count": 138,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1958/metadata.parquet": {
+      "etag": "\"b92ad7a5e8b648035307315b98e9cf0a\"",
+      "size": 247463,
+      "count": 210,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1959/metadata.parquet": {
+      "etag": "\"2eeceee8ab46fd4974b422708624600b\"",
+      "size": 339910,
+      "count": 293,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1960/metadata.parquet": {
+      "etag": "\"6eeee80a9286fa998db623aa4e5ccd5c\"",
+      "size": 436468,
+      "count": 382,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1961/metadata.parquet": {
+      "etag": "\"cb1fc3d82a5acfa2b0bb532780f8f719\"",
+      "size": 598048,
+      "count": 533,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1962/metadata.parquet": {
+      "etag": "\"ffde890653c185f246deb876479215e4\"",
+      "size": 780567,
+      "count": 698,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1963/metadata.parquet": {
+      "etag": "\"5e49de95d2047acf67dfc08871a6576c\"",
+      "size": 597369,
+      "count": 537,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1964/metadata.parquet": {
+      "etag": "\"5c4b96e0a512390db87bcb0ee3414580\"",
+      "size": 653717,
+      "count": 582,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1965/metadata.parquet": {
+      "etag": "\"e8b0d76ca0d38ab9bf0644185013464b\"",
+      "size": 494417,
+      "count": 443,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1966/metadata.parquet": {
+      "etag": "\"7319b86e7874fd925dec4489e86ff7cc\"",
+      "size": 524300,
+      "count": 467,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1967/metadata.parquet": {
+      "etag": "\"3ec2aa4a9c13a7362862e192f18d9858\"",
+      "size": 500330,
+      "count": 447,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1968/metadata.parquet": {
+      "etag": "\"ecf5e7d55a114fd1165acbe259ef64a7\"",
+      "size": 556969,
+      "count": 501,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1969/metadata.parquet": {
+      "etag": "\"a5213622fdc692ba80a494de88ece225\"",
+      "size": 640437,
+      "count": 580,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1970/metadata.parquet": {
+      "etag": "\"612317025b296470e2e22a6e9a99bf6e\"",
+      "size": 576460,
+      "count": 520,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1971/metadata.parquet": {
+      "etag": "\"26242da1b0fd3298c514af0ce1c6d123\"",
+      "size": 609078,
+      "count": 550,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1972/metadata.parquet": {
+      "etag": "\"64e2bf35b43eb56b2b45f377121d075c\"",
+      "size": 549405,
+      "count": 492,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1973/metadata.parquet": {
+      "etag": "\"1fbed43357467dfbca723664468afdfd\"",
+      "size": 534976,
+      "count": 475,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1974/metadata.parquet": {
+      "etag": "\"553a58a3c397c4625bbca68c68c39496\"",
+      "size": 507287,
+      "count": 454,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1975/metadata.parquet": {
+      "etag": "\"21b44e78d0c50c5aa450522f326e7ad6\"",
+      "size": 588641,
+      "count": 528,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1976/metadata.parquet": {
+      "etag": "\"0fb23d018e372bce9300a7ecb4225288\"",
+      "size": 612008,
+      "count": 550,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1977/metadata.parquet": {
+      "etag": "\"78273f860c2ae4d9359fbef5cb3fa4d2\"",
+      "size": 483843,
+      "count": 432,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1978/metadata.parquet": {
+      "etag": "\"ba6cf663298c7030099eff301fac8aed\"",
+      "size": 417343,
+      "count": 369,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1979/metadata.parquet": {
+      "etag": "\"f10cb6bee8f57aa75e9a93c530ce1ab1\"",
+      "size": 477605,
+      "count": 426,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1980/metadata.parquet": {
+      "etag": "\"c8951ab4a63e13e35559f8788bbce000\"",
+      "size": 458668,
+      "count": 406,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1981/metadata.parquet": {
+      "etag": "\"5daa610839db7e90bbc853da191bcd03\"",
+      "size": 362477,
+      "count": 322,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1982/metadata.parquet": {
+      "etag": "\"72cd9d3005b91afa477aa67e0068cfe9\"",
+      "size": 232025,
+      "count": 201,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1983/metadata.parquet": {
+      "etag": "\"c56ebd7cdaf8567bee67a36c4187ea17\"",
+      "size": 289003,
+      "count": 254,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1984/metadata.parquet": {
+      "etag": "\"24e9c744b7f17fcd002971018fda831b\"",
+      "size": 363223,
+      "count": 322,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1985/metadata.parquet": {
+      "etag": "\"f4ae3f2c00286c16e9e3328b0f98e98a\"",
+      "size": 435731,
+      "count": 384,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1986/metadata.parquet": {
+      "etag": "\"e1b94050d5449fae5477cdbbf07f5b1e\"",
+      "size": 322638,
+      "count": 286,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1987/metadata.parquet": {
+      "etag": "\"81a7d6189c1410e24a90da3f9f156f35\"",
+      "size": 503330,
+      "count": 457,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1988/metadata.parquet": {
+      "etag": "\"1681552bd6afe048a1d832987b5f8386\"",
+      "size": 576844,
+      "count": 520,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1989/metadata.parquet": {
+      "etag": "\"729237aea466c22dd8e29a2f84f6fa8f\"",
+      "size": 450064,
+      "count": 398,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1990/metadata.parquet": {
+      "etag": "\"aebac12ef4657adb7d46f94c42f32110\"",
+      "size": 456319,
+      "count": 401,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1991/metadata.parquet": {
+      "etag": "\"b42d9d96a1674677769df1e15469c380\"",
+      "size": 402055,
+      "count": 351,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1992/metadata.parquet": {
+      "etag": "\"2b3f881b489493857c8c0be830160eb2\"",
+      "size": 412490,
+      "count": 363,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1993/metadata.parquet": {
+      "etag": "\"57c4b642d41b80f493c4fd7822e83185\"",
+      "size": 449994,
+      "count": 398,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1994/metadata.parquet": {
+      "etag": "\"cd99215871b142ab18fc424624cb254b\"",
+      "size": 706203,
+      "count": 624,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1995/metadata.parquet": {
+      "etag": "\"3de9a4bcbb678d305d7b74f11fe60334\"",
+      "size": 1033814,
+      "count": 917,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1996/metadata.parquet": {
+      "etag": "\"9448e5038f8e7db0800af26b8fc14f56\"",
+      "size": 1765084,
+      "count": 1538,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1997/metadata.parquet": {
+      "etag": "\"70232213ddb1a3ef771421a13774556a\"",
+      "size": 971590,
+      "count": 846,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1998/metadata.parquet": {
+      "etag": "\"7342970cdc798498a509f9e093fe6125\"",
+      "size": 564133,
+      "count": 494,
+      "dropped": 0
+    },
+    "metadata/parquet/year=1999/metadata.parquet": {
+      "etag": "\"ce9250d6ebcb87a7a654f9e54ecf14db\"",
+      "size": 656646,
+      "count": 574,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2000/metadata.parquet": {
+      "etag": "\"6d719375e70c9c16b8472f57b4be8db8\"",
+      "size": 692663,
+      "count": 610,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2001/metadata.parquet": {
+      "etag": "\"dd1a4f9b9a1ab0d37676f9adf704c40a\"",
+      "size": 687672,
+      "count": 613,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2002/metadata.parquet": {
+      "etag": "\"332b4a88fb28cbd648452ae14cc642e7\"",
+      "size": 644927,
+      "count": 580,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2003/metadata.parquet": {
+      "etag": "\"5cbdbc22835f10c3d164ead16c4a49fd\"",
+      "size": 832106,
+      "count": 752,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2004/metadata.parquet": {
+      "etag": "\"68cc10a078132dcb19e979e0555e6274\"",
+      "size": 811831,
+      "count": 729,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2005/metadata.parquet": {
+      "etag": "\"60b1fc0b7f0b82dbc37f0bad35bb0376\"",
+      "size": 709554,
+      "count": 631,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2006/metadata.parquet": {
+      "etag": "\"9af1ed692734e88bb57f379e0cfef026\"",
+      "size": 1136462,
+      "count": 1029,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2007/metadata.parquet": {
+      "etag": "\"f3658e855fb3385f7356a6bc24fcdcdc\"",
+      "size": 1448990,
+      "count": 1325,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2008/metadata.parquet": {
+      "etag": "\"24ce177ae684acac0f5915840d658cfa\"",
+      "size": 1628969,
+      "count": 1508,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2009/metadata.parquet": {
+      "etag": "\"42895bd23bbf5dabf66128eeb5d7797c\"",
+      "size": 1433347,
+      "count": 1327,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2010/metadata.parquet": {
+      "etag": "\"afa55f587e665cd2ec3101b8756ee589\"",
+      "size": 999108,
+      "count": 907,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2011/metadata.parquet": {
+      "etag": "\"ee7a284989d695e0a109abead3b1c646\"",
+      "size": 932751,
+      "count": 848,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2012/metadata.parquet": {
+      "etag": "\"5bcfee2886590e8736243ef7c604cd56\"",
+      "size": 684977,
+      "count": 623,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2013/metadata.parquet": {
+      "etag": "\"cb27b210690e6765531de6f3c6ab2680\"",
+      "size": 935967,
+      "count": 854,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2014/metadata.parquet": {
+      "etag": "\"650e6c740615dc78fc10a7dd4fccd01f\"",
+      "size": 879794,
+      "count": 795,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2015/metadata.parquet": {
+      "etag": "\"c8c12dfd89c1923c7ead9f70a3106671\"",
+      "size": 837458,
+      "count": 761,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2016/metadata.parquet": {
+      "etag": "\"013999ddb0420bbc1fd2c17cd7616dbd\"",
+      "size": 652076,
+      "count": 589,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2017/metadata.parquet": {
+      "etag": "\"e97364aa17915541244b6d087d683afa\"",
+      "size": 807830,
+      "count": 732,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2018/metadata.parquet": {
+      "etag": "\"8bfa0dd8d5b3a2c8ed42325e7ffdaae0\"",
+      "size": 852502,
+      "count": 795,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2019/metadata.parquet": {
+      "etag": "\"a4dc2f8d88ac233047735b9954228fd7\"",
+      "size": 1136767,
+      "count": 1050,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2020/metadata.parquet": {
+      "etag": "\"21db805de751fc62a16d02b3026a5f6f\"",
+      "size": 627923,
+      "count": 571,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2021/metadata.parquet": {
+      "etag": "\"06298fc3d861651d40ce27586b29293f\"",
+      "size": 771190,
+      "count": 708,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2022/metadata.parquet": {
+      "etag": "\"c56f4b4367943928ab7444381e4b2575\"",
+      "size": 1098148,
+      "count": 1017,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2023/metadata.parquet": {
+      "etag": "\"4cd46d5528c5affb58efa8f6ad50938c\"",
+      "size": 963467,
+      "count": 856,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2024/metadata.parquet": {
+      "etag": "\"899823ca77c2dde7e5768196da11a232\"",
+      "size": 895264,
+      "count": 782,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2025/metadata.parquet": {
+      "etag": "\"d04750e7d133734c395caa91db0b89b2\"",
+      "size": 969598,
+      "count": 897,
+      "dropped": 0
+    },
+    "metadata/parquet/year=2026/metadata.parquet": {
+      "etag": "\"21bbab4df76a58d66f6bce2cad35f69f\"",
+      "size": 299589,
+      "count": 263,
+      "dropped": 0
+    }
+  },
+  "dropped": 0,
+  "updated_at": "2026-12-06T04:31:16.861Z"
+}
