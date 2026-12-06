@@ -4,7 +4,7 @@ export const PAGE_META = {
   home: {
     title: 'India Supreme Court Judgments API | 1950–2026 Metadata',
     description:
-      'Keyless REST API indexing 43,596 Supreme Court of India judgment metadata records (1950–2026) with links to official judgment PDFs.',
+      'Keyless REST API indexing 38,415 Supreme Court of India judgment metadata records (1950–2026) with links to official judgment PDFs.',
   },
   docs: {
     title: 'API Docs | India Supreme Court Judgments API',

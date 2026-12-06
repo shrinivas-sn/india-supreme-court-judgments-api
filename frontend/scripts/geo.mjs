@@ -11,7 +11,7 @@ export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Keyless JSON REST API indexing 43,596 Indian Supreme Court judgment metadata records (1950–2026).`,
+    `> Keyless JSON REST API indexing 38,415 Indian Supreme Court judgment metadata records (1950–2026).`,
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,

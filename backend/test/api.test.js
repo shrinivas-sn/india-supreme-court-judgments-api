@@ -3,8 +3,12 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
 const { createApp } = require('../src/app');
 const { ATTRIBUTION } = require('../src/judgments-service');
+
+const readData = (name) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', name), 'utf8'));
 
 function listen(app) {
   return new Promise((resolve) => {
@@ -54,8 +58,9 @@ test('filtering by year/date/bench/language/q, years list, judges filter, health
     const health = await getJson(url, '/health');
     assert.equal(health.status, 200);
     assert.equal(health.headers.get('access-control-allow-origin'), '*');
-    assert.equal(health.body.data.counts.judgments, 43596);
-    assert.equal(health.body.data.counts.years, 77);
+    assert.equal(health.body.meta.latest_fetched_at, readData('meta.json').fetched_at);
+    assert.equal(health.body.data.counts.judgments, readData('years.json').reduce((n, y) => n + y.count, 0));
+    assert.equal(health.body.data.counts.years, readData('years.json').length);
 
     const filtered = await getJson(url, '/v1/judgments?year=2024&q=VASHIST&language=ENG&limit=5');
     assert.equal(filtered.status, 200);
@@ -67,9 +72,17 @@ test('filtering by year/date/bench/language/q, years list, judges filter, health
     assert.equal(range.status, 200);
     assert.ok(range.body.data.some((x) => x.id === '2024_1_1_10'));
 
+    // Reported in the 1967 volume but decided in 1966: one record, filed under the decision year.
+    const once = await getJson(url, '/v1/judgments?q=1966INSC243');
+    assert.equal(once.body.meta.total_matched, 1);
+    assert.equal(once.body.data[0].id, '1967_2_18_28');
+    assert.equal(once.body.data[0].year, 1966);
+    assert.equal(once.body.data[0].reported_year, 1967);
+    assert.match(once.body.data[0].source_url, /year=1967\/english\/1967_2_18_28_EN\.pdf$/);
+
     const years = await getJson(url, '/v1/years');
     assert.equal(years.status, 200);
-    assert.equal(years.body.data.length, 77);
+    assert.equal(years.body.data.length, readData('years.json').length);
 
     const judges = await getJson(url, '/v1/judges?q=PASAYAT');
     assert.equal(judges.status, 200);

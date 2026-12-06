@@ -2,7 +2,7 @@ export const API_ENDPOINTS = [
   {
     method: 'GET',
     path: '/v1/judgments',
-    summary: 'Search and filter 43,596 Supreme Court judgment metadata records across 1950–2026.',
+    summary: 'Search and filter 38,415 Supreme Court judgment metadata records across 1950–2026.',
     query: 'q, year, from (YYYY-MM-DD), to (YYYY-MM-DD), bench, language, limit (default 20, max 100), offset',
     example: '/v1/judgments?year=2024&language=ENG&limit=10',
     parameters: [

@@ -76,6 +76,33 @@ function stripForShard(j) {
   return { ...rest, _q: search_text };
 }
 
+function assertCountWithinDropLimit(prevCount, nextCount, label) {
+  if (prevCount > 0 && nextCount < prevCount * 0.9) {
+    throw new Error(`${label} count drop > 10% (${prevCount} -> ${nextCount}); refusing write`);
+  }
+}
+
+/** Upstream files a judgment under its decision year and again under its report volume year; keep the first. */
+function dedupeShards(shards) {
+  const owner = new Map();
+  for (const [shardYear, records] of shards) {
+    for (const r of records) {
+      if (!owner.has(r.id) || r.year === shardYear) owner.set(r.id, shardYear);
+    }
+  }
+  return new Map([...shards].map(([y, records]) => [y, records.filter((r) => owner.get(r.id) === y)]));
+}
+
+function dedupeShardFiles(shardsDir) {
+  const files = fs.readdirSync(shardsDir).filter((f) => /^\d{4}\.json$/.test(f)).sort();
+  const shards = new Map(files.map((f) => [Number(f.slice(0, 4)), JSON.parse(fs.readFileSync(path.join(shardsDir, f), "utf8"))]));
+  for (const [y, records] of dedupeShards(shards)) {
+    if (records.length !== shards.get(y).length) {
+      fs.writeFileSync(path.join(shardsDir, `${y}.json`), `${JSON.stringify(records)}\n`);
+    }
+  }
+}
+
 function rebuildSummaries(shardsDir, outDir) {
   const files = fs.existsSync(shardsDir) ? fs.readdirSync(shardsDir).filter((f) => /^\d{4}\.json$/.test(f)).sort() : [];
   const years = [];
@@ -137,6 +164,7 @@ async function run({ outDir = DATA_DIR } = {}) {
       const ab = await res.arrayBuffer();
       const rawRows = await parquetReadObjects({ file: ab, compressors });
       const { judgments, dropped } = buildDatasets(rawRows, { key: item.key });
+      assertCountWithinDropLimit(manifest.keys[item.key]?.count || 0, judgments.length, item.key);
       totalDropped += dropped;
       const yearLabel = item.year || "unknown";
       fs.writeFileSync(
@@ -148,6 +176,7 @@ async function run({ outDir = DATA_DIR } = {}) {
     manifest.dropped = Object.values(manifest.keys).reduce((sum, v) => sum + (v.dropped || 0), 0);
     manifest.updated_at = new Date().toISOString();
     fs.writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
+    dedupeShardFiles(shardsDir);
     const summary = rebuildSummaries(shardsDir, outDir);
     console.log(`years=${summary.years} judgments=${summary.judgments} changed=${changed.length} dropped=${totalDropped}`);
     return { ...summary, changed: changed.length, dropped: totalDropped };
@@ -169,4 +198,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { run, listParquetKeys, planChangedParquetKeys, buildDatasets, rebuildSummaries };
+module.exports = { run, listParquetKeys, planChangedParquetKeys, buildDatasets, rebuildSummaries, dedupeShards, assertCountWithinDropLimit };

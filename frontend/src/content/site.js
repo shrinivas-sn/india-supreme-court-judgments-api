@@ -2,7 +2,7 @@ export const DEFAULT_SITE_URL = 'https://india-supreme-court-judgments-api.verce
 
 export const SITE_NAME = 'India Supreme Court Judgments API';
 export const SITE_SHORT = 'SC Judgments';
-export const SITE_TAGLINE = '43,596 Supreme Court Judgment Records (1950–2026)';
+export const SITE_TAGLINE = '38,415 Supreme Court Judgment Records (1950–2026)';
 export const DISPLAY_UPDATED = '6 December 2026';
 
 export const ATTRIBUTION = 'Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts.';

@@ -70,7 +70,7 @@ const html = `<!doctype html>
     <div>
       <span class="tag">KEYLESS REST API · AWS OPEN DATA (CC-BY-4.0)</span>
       <h1>India Supreme Court Judgments API</h1>
-      <p>43,596 Judgments · 77 Years (1950–2026) · 283 Bench Judges · Official PDFs</p>
+      <p>38,415 Judgments · 77 Years (1950–2026) · 283 Bench Judges · Official PDFs</p>
     </div>
     <div class="footer">
       <span>GET /v1/judgments · /v1/years · /v1/judges</span>

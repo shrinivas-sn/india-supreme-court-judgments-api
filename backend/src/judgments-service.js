@@ -210,7 +210,7 @@ function createJudgmentsService({ dataDir = DEFAULT_DATA_DIR } = {}) {
     const idPrefix = /^(\d{4})_/.exec(clean);
     const ncPrefix = /^(\d{4})insc/i.exec(clean);
     if (idPrefix) {
-      candidateYears.push(Number(idPrefix[1]));
+      candidateYears.push(Number(idPrefix[1]), Number(idPrefix[1]) - 1);
     } else if (ncPrefix) {
       const y = Number(ncPrefix[1]);
       candidateYears.push(y, y + 1);

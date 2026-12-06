@@ -61,9 +61,10 @@ function extractRawHtmlFields(rawHtml) {
 function parseJudgmentMetadata(raw, sourceKey = "") {
   const extracted = raw.raw_html ? extractRawHtmlFields(raw.raw_html) : {};
   const id = String(raw.path || "").trim();
-  const year = Number(raw.year || raw.citation_year || (/(\d{4})/.exec(id)?.[1] ?? 0)) || null;
+  const reportedYear = Number(raw.year || raw.citation_year || (/(\d{4})/.exec(id)?.[1] ?? 0)) || null;
   const rawDate = raw.decision_date || extracted.decision_date || null;
   const decisionDate = toIsoDate(rawDate) || rawDate;
+  const year = Number(/^(\d{4})-/.exec(decisionDate || "")?.[1]) || reportedYear;
   const languagesRaw = raw.available_languages
     ? String(raw.available_languages).split(",").map((s) => s.trim()).filter(Boolean)
     : extracted.available_languages || ["ENG"];
@@ -74,6 +75,7 @@ function parseJudgmentMetadata(raw, sourceKey = "") {
     case_id: raw.case_id || raw.nc_display || null,
     cnr: raw.cnr || extracted.cnr || null,
     year,
+    reported_year: reportedYear,
     decision_date: decisionDate,
     decision_date_raw: rawDate,
     case_number: extracted.case_number || null,
@@ -86,8 +88,8 @@ function parseJudgmentMetadata(raw, sourceKey = "") {
     citation: raw.citation || extracted.citation || null,
     disposal_nature: raw.disposal_nature || extracted.disposal_nature || null,
     available_languages: languagesRaw,
-    source_url: year && id
-      ? `https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=${year}/english/${id}_EN.pdf`
+    source_url: reportedYear && id
+      ? `https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=${reportedYear}/english/${id}_EN.pdf`
       : null,
     official_portal_url: "https://scr.sci.gov.in/scrsearch/",
     attribution: "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts.",

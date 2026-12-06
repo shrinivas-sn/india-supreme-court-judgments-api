@@ -6,7 +6,7 @@ export const GUIDES = [
     date: '2026-12-06',
     readTime: '3 min read',
     summary:
-      'Filter 43,596 Supreme Court judgment records (1950–2026) by party name, date window, bench judge, language, or neutral citation.',
+      'Filter 38,415 Supreme Court judgment records (1950–2026) by party name, date window, bench judge, language, or neutral citation.',
     sections: [
       {
         heading: 'Lookup by path ID or neutral citation',

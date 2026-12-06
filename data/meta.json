@@ -2,10 +2,10 @@
   "source": "Indian Supreme Court Judgments (AWS Open Data, Dattam Labs, from eCourts)",
   "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts.",
   "source_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
-  "fetched_at": "2026-12-06T04:31:17.973Z",
+  "fetched_at": "2026-12-06T16:46:44.438Z",
   "counts": {
     "years": 77,
-    "judgments": 43596,
+    "judgments": 38415,
     "judges": 283
   }
 }
