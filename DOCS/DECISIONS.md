@@ -1,1 +1,31 @@
 # Decisions — India Supreme Court Judgments API
+
+## D-LIC — Licence and Duplication Gate (2026-12-06)
+
+- **Decision:** **`go`** — Ingestion from the AWS Open Data Registry (`s3://indian-supreme-court-judgments`, region `ap-south-1`, managed by Dattam Labs) under `CC-BY-4.0`, containing factual judgment metadata originating from Supreme Court eCourts (`scr.sci.gov.in` / `ecourts.gov.in`), is legally permitted for a free, keyless REST API with prominent attribution and links to official judgment sources.
+
+### 1. Upstream eCourts / SCR Copyright Policy
+- **`https://ecourts.gov.in/ecourts2.0//?p=about_us/copyright`** (fetched 2026-12-06, HTTP `200`, Last Updated Date `11 April 2026`):
+  > "The contents on this website shall not be reproduced partially or fully, without duly & prominently acknowledging the source. The contents of this website cannot be used in any misleading or objectionable context or derogatory manner. However the permission to reproduce the material available on the e-Courts website shall not extend to any material which is identified as being copyright of a third party. Authorization to reproduce such material must be obtained from the Courts Concerned."
+- **`https://scr.sci.gov.in/scrsearch/?p=pdf_search/footerlinks/cp&escr_flag=`** (fetched 2026-12-06, HTTP `200`, Last Updated `17-04-2026`, linked from `vanga/indian-supreme-court-judgments`): matches the identical permission clause ("shall not be reproduced partially or fully, without duly & prominently acknowledging the source...").
+- **`https://ecourts.gov.in/ecourts2.0//?p=about_us/terms`** & **`https://scr.sci.gov.in/scrsearch/?p=pdf_search/footerlinks/tc`**: reference-only disclaimer (`not purport to a legal document`); must not present API output as legal advice or an official court record.
+
+### 2. AWS Open Data / Dattam Labs Dataset README
+- **`https://github.com/vanga/indian-supreme-court-judgments/blob/main/README.md`** (fetched 2026-12-06, HTTP `200`):
+  - Upstream source cited as Supreme Court eCourts (`https://scr.sci.gov.in`).
+  - Licence explicitly stated: `"The data is licensed under Creative Commons Attribution 4.0 (CC-BY-4.0) (https://creativecommons.org/licenses/by/4.0/), which means you are free to use, share, and adapt the data as long as you provide appropriate attribution."`
+  - Bucket structure exposes `metadata/json/year=YYYY/*.json`, `metadata/tar/year=YYYY/metadata.tar`, and `metadata/parquet/year=YYYY/metadata.parquet`. No third-party proprietary copyright claim is asserted over metadata fields.
+
+### 3. Statutory Basis (`api-projects/research/_shared/copyright-s52.md`)
+- Copyright Act, 1957 (14 of 1957), official text from `https://copyright.gov.in/Documents/CopyrightRules1957.pdf`:
+  > "52. Certain acts not to be infringement of copyright.— (1) The following acts shall not constitute an infringement of copyright, namely,— … (q) the reproduction or publication of— … (iv) any judgment or order of a court, tribunal or other judicial authority, unless the reproduction or publication of such judgment or order is prohibited by the court, the tribunal or other judicial authority, as the case may be;"
+  - (India Code `indiacode.gov.in` is read-only / not an ingestion path per Plan Issue 2.)
+
+### 4. Duplication Check (2026-12-06)
+- `gh search repos "supreme court india api" --limit 20` -> `0` matching public repositories (`[]`).
+- `curl -s https://raw.githubusercontent.com/public-apis/public-apis/master/README.md` (`supreme|judgment|court`) -> `4` total matches across all jurisdictions:
+  - `[eCourtsIndia](https://ecourtsindia.com/api)` — **`apiKey`** (keyed, not free/keyless; fails `competitor_bar`)
+  - `nu:legal Deutsches Recht` (German decisions)
+  - `Probative Legal Marketing Data` (US filings)
+  - `Padel Snipe` (European padel courts)
+- **Result:** `0` free, keyless public REST APIs covering Indian Supreme Court judgment metadata.
