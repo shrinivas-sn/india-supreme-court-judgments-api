@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India Supreme Court Judgments API exists: eCourts/AWS Open Data judgment metadata as JSON, who built it, and how to report issues.",
+  "problem": "Supreme Court of India judgment metadata from eCourts is archived in AWS Open Data as year-partitioned Parquet and JSON blobs with embedded raw HTML fragments, requiring custom ingestion before simple REST queries work.",
+  "whyBuilt": "I built this API so legal researchers, civic tools, and developers can search judgment metadata by party, case number, bench, date, or neutral citation and jump straight to the official PDF with one keyless request. It does not host full judgment texts or provide legal advice.",
+  "audiences": [
+    "Legal-tech builders and case-law search interfaces",
+    "Judicial researchers and empirical court analysts",
+    "Journalists, students, and civic open-data projects"
+  ],
+  "howMade": "A bi-monthly ingest checks AWS Open Data Parquet ETags, extracts case numbers and bench sizes from eCourts metadata, builds lowercase search indices, and writes year-sharded JSON under CC-BY-4.0.",
+  "updated": "2026-12-06"
+}

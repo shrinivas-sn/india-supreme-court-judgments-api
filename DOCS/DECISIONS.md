@@ -65,3 +65,18 @@
 ### Portal Pages (`CONVENTIONS.md`)
 - Prerendered static routes: `/`, `/docs`, `/playground`, `/guides`, `/status`, `/about` (`sync-identity.js`).
 - **Owner sign-off:** Approved by owner on `2026-12-06` (`"Approve both Phase 3 and Phase 5 designs"`).
+
+## D-AUDIT — Production Readiness & Non-Fixture Spot-Checks (2026-12-06)
+
+- **Decision:** **`prod-audit-passed`**
+- **Automated Verification (`SITE_URL=https://india-supreme-court-judgments-api.vercel.app`):**
+  - `npm run verify` exited `0` (6 backend + ingest tests, SSR test, Vite client+SSR build + prerender of 7 routes + `404.html`, dist test, and `verify-seo` `0 errors, 0 warnings`).
+  - `real-data-gate.js` returned `PASS (0 finding(s))`.
+  - `manifest.js validate` exited `0`; `sync-identity.js --check` returned `OK 1 projects`.
+- **Non-Fixture Side-by-Side Spot-Checks vs Live S3 Official Judgment PDFs (`indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com`, fetched 2026-12-06):**
+  1. `1975_1_104_120` (`1974INSC96`, `690,990` bytes): `BISHAN SARUP GUPTA ETC. ETC. v. UNION OF INDIA & ORS. ETC. ETC.`, `April 16, 1974` (`1974-04-16`), `CIVIL APPEAL No. 2060/1971` — exact match.
+  2. `2005_1_145_151` (`2005INSC10`, `191,601` bytes): `COLLECTOR OF CENTRAL EXCISE v. M/S. MATADOR FOAM AND ORS.`, `JANUARY 5, 2005` (`2005-01-05`), `CIVIL APPEAL No. 3832/1999` — exact match.
+  3. `2024_1_1_10` (`2024INSC2`, `132,971` bytes): `Vashist Narayan Kumar v. The State of Bihar & Ors.`, `02 January 2024` (`2024-01-02`), `Civil Appeal No. 1 of 2024`, `[2024] 1 S.C.R. 1` — exact match.
+- **8-Dimension Prod-Bug-Auditor & Security/Slop Summary:**
+  - Year-sharded lazy loader (`judgments-service.js`) strips internal `_q` search field from all API and snapshot outputs; strict calendar date validation (`from`/`to`, `from <= to`), 4-digit year range (`1950..2100`), bracketed/array query rejection, and O(1) prefix shard lookup for `YYYY_...` and `YYYYINSC...`.
+  - Scorecard: Security **Pass**, Error Handling & Resilience **Pass**, Observability **Pass**, Test Coverage & CI **Pass**, Scalability / Performance **Pass**, Deployment Hygiene **Pass**, Data Integrity **Pass**, Docs / Operability **Pass** (`0` open confirmed/plausible findings).

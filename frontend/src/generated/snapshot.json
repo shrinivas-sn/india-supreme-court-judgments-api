@@ -1,0 +1,719 @@
+{
+  "meta": {
+    "source": "Indian Supreme Court Judgments (AWS Open Data, Dattam Labs, from eCourts)",
+    "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts.",
+    "source_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+    "fetched_at": "2026-12-06T04:31:17.973Z",
+    "counts": {
+      "years": 77,
+      "judgments": 43596,
+      "judges": 283
+    }
+  },
+  "years": [
+    {
+      "year": 2026,
+      "count": 263
+    },
+    {
+      "year": 2025,
+      "count": 897
+    },
+    {
+      "year": 2024,
+      "count": 782
+    },
+    {
+      "year": 2023,
+      "count": 856
+    },
+    {
+      "year": 2022,
+      "count": 1017
+    },
+    {
+      "year": 2021,
+      "count": 708
+    },
+    {
+      "year": 2020,
+      "count": 571
+    },
+    {
+      "year": 2019,
+      "count": 1050
+    },
+    {
+      "year": 2018,
+      "count": 795
+    },
+    {
+      "year": 2017,
+      "count": 732
+    },
+    {
+      "year": 2016,
+      "count": 589
+    },
+    {
+      "year": 2015,
+      "count": 761
+    },
+    {
+      "year": 2014,
+      "count": 795
+    },
+    {
+      "year": 2013,
+      "count": 854
+    },
+    {
+      "year": 2012,
+      "count": 623
+    },
+    {
+      "year": 2011,
+      "count": 848
+    },
+    {
+      "year": 2010,
+      "count": 907
+    },
+    {
+      "year": 2009,
+      "count": 1327
+    },
+    {
+      "year": 2008,
+      "count": 1508
+    },
+    {
+      "year": 2007,
+      "count": 1325
+    },
+    {
+      "year": 2006,
+      "count": 1029
+    },
+    {
+      "year": 2005,
+      "count": 631
+    },
+    {
+      "year": 2004,
+      "count": 729
+    },
+    {
+      "year": 2003,
+      "count": 752
+    },
+    {
+      "year": 2002,
+      "count": 580
+    },
+    {
+      "year": 2001,
+      "count": 613
+    },
+    {
+      "year": 2000,
+      "count": 610
+    },
+    {
+      "year": 1999,
+      "count": 574
+    },
+    {
+      "year": 1998,
+      "count": 494
+    },
+    {
+      "year": 1997,
+      "count": 846
+    },
+    {
+      "year": 1996,
+      "count": 1538
+    },
+    {
+      "year": 1995,
+      "count": 917
+    },
+    {
+      "year": 1994,
+      "count": 624
+    },
+    {
+      "year": 1993,
+      "count": 398
+    },
+    {
+      "year": 1992,
+      "count": 363
+    },
+    {
+      "year": 1991,
+      "count": 351
+    },
+    {
+      "year": 1990,
+      "count": 401
+    },
+    {
+      "year": 1989,
+      "count": 398
+    },
+    {
+      "year": 1988,
+      "count": 520
+    },
+    {
+      "year": 1987,
+      "count": 457
+    },
+    {
+      "year": 1986,
+      "count": 286
+    },
+    {
+      "year": 1985,
+      "count": 384
+    },
+    {
+      "year": 1984,
+      "count": 322
+    },
+    {
+      "year": 1983,
+      "count": 254
+    },
+    {
+      "year": 1982,
+      "count": 201
+    },
+    {
+      "year": 1981,
+      "count": 322
+    },
+    {
+      "year": 1980,
+      "count": 406
+    },
+    {
+      "year": 1979,
+      "count": 426
+    },
+    {
+      "year": 1978,
+      "count": 369
+    },
+    {
+      "year": 1977,
+      "count": 432
+    },
+    {
+      "year": 1976,
+      "count": 550
+    },
+    {
+      "year": 1975,
+      "count": 528
+    },
+    {
+      "year": 1974,
+      "count": 454
+    },
+    {
+      "year": 1973,
+      "count": 475
+    },
+    {
+      "year": 1972,
+      "count": 492
+    },
+    {
+      "year": 1971,
+      "count": 550
+    },
+    {
+      "year": 1970,
+      "count": 520
+    },
+    {
+      "year": 1969,
+      "count": 580
+    },
+    {
+      "year": 1968,
+      "count": 501
+    },
+    {
+      "year": 1967,
+      "count": 447
+    },
+    {
+      "year": 1966,
+      "count": 467
+    },
+    {
+      "year": 1965,
+      "count": 443
+    },
+    {
+      "year": 1964,
+      "count": 582
+    },
+    {
+      "year": 1963,
+      "count": 537
+    },
+    {
+      "year": 1962,
+      "count": 698
+    },
+    {
+      "year": 1961,
+      "count": 533
+    },
+    {
+      "year": 1960,
+      "count": 382
+    },
+    {
+      "year": 1959,
+      "count": 293
+    },
+    {
+      "year": 1958,
+      "count": 210
+    },
+    {
+      "year": 1957,
+      "count": 138
+    },
+    {
+      "year": 1956,
+      "count": 83
+    },
+    {
+      "year": 1955,
+      "count": 177
+    },
+    {
+      "year": 1954,
+      "count": 174
+    },
+    {
+      "year": 1953,
+      "count": 132
+    },
+    {
+      "year": 1952,
+      "count": 106
+    },
+    {
+      "year": 1951,
+      "count": 66
+    },
+    {
+      "year": 1950,
+      "count": 43
+    }
+  ],
+  "judges": [
+    {
+      "name": "ARIJIT PASAYAT",
+      "count": 1966
+    },
+    {
+      "name": "K. RAMASWAMY",
+      "count": 1807
+    },
+    {
+      "name": "S.B. SINHA",
+      "count": 1540
+    },
+    {
+      "name": "P.B. GAJENDRAGADKAR",
+      "count": 1170
+    },
+    {
+      "name": "J.C. SHAH",
+      "count": 1061
+    },
+    {
+      "name": "G.B. PATTANAIK",
+      "count": 716
+    },
+    {
+      "name": "BHUVNESHWAR PRASAD SINHA",
+      "count": 701
+    },
+    {
+      "name": "D.Y. CHANDRACHUD",
+      "count": 670
+    },
+    {
+      "name": "K. SUBBA RAO",
+      "count": 655
+    },
+    {
+      "name": "A.N. RAY",
+      "count": 611
+    },
+    {
+      "name": "DIPAK MISRA",
+      "count": 546
+    },
+    {
+      "name": "M.R. SHAH",
+      "count": 546
+    },
+    {
+      "name": "Y.V. CHANDRACHUD",
+      "count": 523
+    },
+    {
+      "name": "S.M. SIKRI",
+      "count": 514
+    },
+    {
+      "name": "V.R. KRISHNA IYER",
+      "count": 510
+    },
+    {
+      "name": "P. SATHASIVAM",
+      "count": 482
+    },
+    {
+      "name": "P.N. BHAGWATI",
+      "count": 439
+    },
+    {
+      "name": "KULDIP SINGH",
+      "count": 430
+    },
+    {
+      "name": "S. RAJENDRA BABU",
+      "count": 411
+    },
+    {
+      "name": "S.K. DAS",
+      "count": 406
+    }
+  ],
+  "judgments": [
+    {
+      "id": "1950_1_15_25",
+      "nc_display": "1950INSC1",
+      "case_id": "1950 INSC 1",
+      "cnr": "ESCR010000021950",
+      "year": 1950,
+      "decision_date": "1950-03-14",
+      "decision_date_raw": "14-03-1950",
+      "case_number": "CIVIL APPEAL No. 3/1948",
+      "title": "RAM KRISHNA RAMNATH AGARWAL OF KAMPTEE  versus SECRETARY, MUNICIPAL COMMITTEE, KAMP TEE.",
+      "petitioner": "RAM KRISHNA RAMNATH AGARWAL OF KAMPTEE",
+      "respondent": "SECRETARY, MUNICIPAL COMMITTEE, KAMP TEE.",
+      "coram": "HARILAL JEKISUNDAS KANIA, M. PATANJALI SASTRI, SIR SYED FAZL ALI",
+      "author_judge": null,
+      "bench_size": "3 Judges",
+      "citation": "[1950] 1 S.C.R. 15",
+      "disposal_nature": null,
+      "available_languages": [
+        "ENG",
+        "HIN",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=1950/english/1950_1_15_25_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "1990_1_1027_1030",
+      "nc_display": "1990INSC91",
+      "case_id": "1990 INSC 91",
+      "cnr": "ESCR010000011990",
+      "year": 1990,
+      "decision_date": "1990-03-19",
+      "decision_date_raw": "19-03-1990",
+      "case_number": "CIVIL APPEAL No. 4447/1988",
+      "title": "COLLECTOR OF CENTRAL EXCISE, CALCUTTA versus BERGER PAINTS INDIA LTD.",
+      "petitioner": "COLLECTOR OF CENTRAL EXCISE, CALCUTTA",
+      "respondent": "BERGER PAINTS INDIA LTD.",
+      "coram": "SABYASACHI MUKHERJI",
+      "author_judge": null,
+      "bench_size": "2 Judges",
+      "citation": "[1990] 1 S.C.R. 1027",
+      "disposal_nature": "Disposed off",
+      "available_languages": [
+        "ENG",
+        "BEN",
+        "HIN",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=1990/english/1990_1_1027_1030_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_10_108_125",
+      "nc_display": "2024INSC735",
+      "case_id": "2024 INSC 735",
+      "cnr": "ESCR010004822024",
+      "year": 2024,
+      "decision_date": "2024-09-25",
+      "decision_date_raw": "25-09-2024",
+      "case_number": "CRIMINAL APPEAL No. 1031/2015",
+      "title": "VIJAY SINGH @ VIJAY KR. SHARMA versus THE STATE OF BIHAR",
+      "petitioner": "VIJAY SINGH @ VIJAY KR. SHARMA",
+      "respondent": "THE STATE OF BIHAR",
+      "coram": "BELA M. TRIVEDI",
+      "author_judge": null,
+      "bench_size": "2 Judges",
+      "citation": "[2024] 10 S.C.R. 108",
+      "disposal_nature": "Disposed off",
+      "available_languages": [
+        "ENG",
+        "HIN",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_10_108_125_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_1_1_10",
+      "nc_display": "2024INSC2",
+      "case_id": "2024 INSC 2",
+      "cnr": "ESCR010000162024",
+      "year": 2024,
+      "decision_date": "2024-01-02",
+      "decision_date_raw": "02-01-2024",
+      "case_number": "CIVIL APPEAL No. 1/2024",
+      "title": "VASHIST NARAYAN KUMAR versus STATE OF BIHAR & ORS.",
+      "petitioner": "VASHIST NARAYAN KUMAR",
+      "respondent": "STATE OF BIHAR & ORS.",
+      "coram": "J.K. MAHESHWARI",
+      "author_judge": null,
+      "bench_size": "2 Judges",
+      "citation": "[2024] 1 S.C.R. 1",
+      "disposal_nature": "Appeal(s) allowed",
+      "available_languages": [
+        "ENG",
+        "ASM",
+        "HIN",
+        "MAR",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_1_10_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_1_11_20",
+      "nc_display": "2024INSC8",
+      "case_id": "2024 INSC 8",
+      "cnr": "ESCR010000172024",
+      "year": 2024,
+      "decision_date": "2024-01-03",
+      "decision_date_raw": "03-01-2024",
+      "case_number": "CIVIL APPEAL No. 9941/2016",
+      "title": "MARY PUSHPAM versus TELVI CURUSUMARY & ORS.",
+      "petitioner": "MARY PUSHPAM",
+      "respondent": "TELVI CURUSUMARY & ORS.",
+      "coram": "VIKRAM NATH",
+      "author_judge": null,
+      "bench_size": "2 Judges",
+      "citation": "[2024] 1 S.C.R. 11",
+      "disposal_nature": "Appeal(s) allowed",
+      "available_languages": [
+        "ENG",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_11_20_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_1_114_139",
+      "nc_display": "2024INSC14",
+      "case_id": "2024 INSC 14",
+      "cnr": "ESCR010000252024",
+      "year": 2024,
+      "decision_date": "2024-01-03",
+      "decision_date_raw": "03-01-2024",
+      "case_number": "CIVIL APPEAL No. 9133/2019",
+      "title": "DBS BANK LIMITED SINGAPORE versus RUCHI SOYA INDUSTRIES LIMITED AND ANOTHER",
+      "petitioner": "DBS BANK LIMITED SINGAPORE",
+      "respondent": "RUCHI SOYA INDUSTRIES LIMITED AND ANOTHER",
+      "coram": "SANJIV KHANNA",
+      "author_judge": null,
+      "bench_size": "2 Judges",
+      "citation": "[2024] 1 S.C.R. 114",
+      "disposal_nature": "Matter referred to larger bench",
+      "available_languages": [
+        "ENG",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_114_139_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_1_140_170",
+      "nc_display": "2024INSC15",
+      "case_id": "2024 INSC 15",
+      "cnr": "ESCR010000262024",
+      "year": 2024,
+      "decision_date": "2024-01-03",
+      "decision_date_raw": "03-01-2024",
+      "case_number": "CIVIL APPEAL No. 3088/2020",
+      "title": "BHARTI AIRTEL LIMITED AND ANOTHER versus VIJAYKUMAR V. IYER AND OTHERS",
+      "petitioner": "BHARTI AIRTEL LIMITED AND ANOTHER",
+      "respondent": "VIJAYKUMAR V. IYER AND OTHERS",
+      "coram": "SANJIV KHANNA",
+      "author_judge": null,
+      "bench_size": "2 Judges",
+      "citation": "[2024] 1 S.C.R. 140",
+      "disposal_nature": "Dismissed",
+      "available_languages": [
+        "ENG",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_140_170_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_1_171_210",
+      "nc_display": "2024INSC3",
+      "case_id": "2024 INSC 3",
+      "cnr": "ESCR010000272024",
+      "year": 2024,
+      "decision_date": "2024-01-03",
+      "decision_date_raw": "03-01-2024",
+      "case_number": "WRIT PETITION (CIVIL) No. 162/2023",
+      "title": "VISHAL TIWARI versus UNION OF INDIA & ORS",
+      "petitioner": "VISHAL TIWARI",
+      "respondent": "UNION OF INDIA & ORS",
+      "coram": "D.Y. CHANDRACHUD",
+      "author_judge": null,
+      "bench_size": "3 Judges",
+      "citation": "[2024] 1 S.C.R. 171",
+      "disposal_nature": "Disposed off",
+      "available_languages": [
+        "ENG",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_171_210_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_1_21_39",
+      "nc_display": "2024INSC7",
+      "case_id": "2024 INSC 7",
+      "cnr": "ESCR010000182024",
+      "year": 2024,
+      "decision_date": "2024-01-03",
+      "decision_date_raw": "03-01-2024",
+      "case_number": "CIVIL APPEAL No. 20/2024",
+      "title": "RADHEY SHYAM YADAV & ANR. ETC. versus STATE OF U.P. & ORS.",
+      "petitioner": "RADHEY SHYAM YADAV & ANR. ETC.",
+      "respondent": "STATE OF U.P. & ORS.",
+      "coram": "J.K. MAHESHWARI",
+      "author_judge": null,
+      "bench_size": "2 Judges",
+      "citation": "[2024] 1 S.C.R. 21",
+      "disposal_nature": null,
+      "available_languages": [
+        "ENG",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_21_39_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_1_211_240",
+      "nc_display": "2024INSC4",
+      "case_id": "2024 INSC 4",
+      "cnr": "ESCR010000282024",
+      "year": 2024,
+      "decision_date": "2024-01-03",
+      "decision_date_raw": "03-01-2024",
+      "case_number": "CIVIL APPEAL No. 23/2024",
+      "title": "STATE OF UTTAR PRADESH & ORS versus ASSOCIATION OF RETIRED SUPREME COURT AND HIGH COURT JUDGES AT ALLAHABAD & ORS",
+      "petitioner": "STATE OF UTTAR PRADESH & ORS",
+      "respondent": "ASSOCIATION OF RETIRED SUPREME COURT AND HIGH COURT JUDGES AT ALLAHABAD & ORS",
+      "coram": "D.Y. CHANDRACHUD",
+      "author_judge": null,
+      "bench_size": "3 Judges",
+      "citation": "[2024] 1 S.C.R. 211",
+      "disposal_nature": null,
+      "available_languages": [
+        "ENG",
+        "HIN",
+        "PUN",
+        "TEL"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_211_240_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_1_241_247",
+      "nc_display": "2024INSC16",
+      "case_id": "2024 INSC 16",
+      "cnr": "ESCR010000292024",
+      "year": 2024,
+      "decision_date": "2024-01-03",
+      "decision_date_raw": "03-01-2024",
+      "case_number": "CRIMINAL APPEAL No. 42/2024",
+      "title": "SATISH P. BHATT versus  STATE OF MAHARASHTRA & ANR",
+      "petitioner": "SATISH P. BHATT",
+      "respondent": "STATE OF MAHARASHTRA & ANR",
+      "coram": "VIKRAM NATH",
+      "author_judge": null,
+      "bench_size": "2 Judges",
+      "citation": "[2024] 1 S.C.R. 241",
+      "disposal_nature": "Dismissed",
+      "available_languages": [
+        "ENG",
+        "MAR",
+        "NEP",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_241_247_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    },
+    {
+      "id": "2024_1_40_59",
+      "nc_display": "2024INSC6",
+      "case_id": "2024 INSC 6",
+      "cnr": "ESCR010000192024",
+      "year": 2024,
+      "decision_date": "2024-01-03",
+      "decision_date_raw": "03-01-2024",
+      "case_number": "CRIMINAL APPEAL No. 1420/2019",
+      "title": "NEERAJ SHARMA versus STATE OF CHHATTISGARH",
+      "petitioner": "NEERAJ SHARMA",
+      "respondent": "STATE OF CHHATTISGARH",
+      "coram": "SUDHANSHU DHULIA",
+      "author_judge": null,
+      "bench_size": "2 Judges",
+      "citation": "[2024] 1 S.C.R. 40",
+      "disposal_nature": "Case Partly allowed",
+      "available_languages": [
+        "ENG",
+        "HIN",
+        "PUN"
+      ],
+      "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_40_59_EN.pdf",
+      "official_portal_url": "https://scr.sci.gov.in/scrsearch/",
+      "attribution": "Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."
+    }
+  ]
+}
