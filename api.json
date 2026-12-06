@@ -1,0 +1,22 @@
+{
+  "manifest_version": 1,
+  "slug": "india-supreme-court-judgments",
+  "name": "India Supreme Court Judgments API",
+  "one_liner": "Free, keyless REST API for Indian Supreme Court judgment metadata (1950–2025+) with links to official judgment PDFs.",
+  "category": "Government",
+  "repo": null,
+  "source": {
+    "name": "Indian Supreme Court Judgments (AWS Open Data, Dattam Labs, from eCourts)",
+    "url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+    "license": "CC-BY-4.0"
+  },
+  "not_provided": [
+    "Full judgment text hosting (links to the official PDF instead)",
+    "High Court and district court judgments",
+    "Legal advice or case status"
+  ],
+  "stack": null,
+  "deploy": { "portal_url": null, "api_base_url": null, "health_path": null, "warmup_path": null },
+  "routes": [],
+  "submission": { "terms": [], "targets": [] }
+}
