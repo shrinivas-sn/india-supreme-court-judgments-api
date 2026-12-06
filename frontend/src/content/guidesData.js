@@ -36,4 +36,61 @@ export const GUIDES = [
       },
     ],
   },
+  {
+    id: 'finding-supreme-court-judgments-by-judge',
+    shortTitle: 'Judgments by Judge',
+    title: 'Finding Supreme Court Judgments by Judge',
+    date: '2026-12-06',
+    readTime: '3 min read',
+    summary: 'Look up the exact spelling of a judge on /v1/judges, then pass it as bench on /v1/judgments to list the cases they sat on.',
+    sections: [
+      {
+        heading: 'Get the exact name',
+        paragraphs: [
+          'Different judges can share a surname. A search for chandrachud returns D.Y. CHANDRACHUD and Y.V. CHANDRACHUD, each with a count. Use the full name from this list in the next step.',
+        ],
+        code: 'curl -s "https://india-supreme-court-judgments-api.vercel.app/v1/judges?q=chandrachud"',
+      },
+      {
+        heading: 'List the cases',
+        paragraphs: [
+          'bench matches the names in coram, which holds the full bench where the source gives it, and in author_judge. Add from and to for a date window.',
+          'author_judge is empty in some records. Do not treat an empty value as an unsigned judgment.',
+        ],
+        code: 'curl -s "https://india-supreme-court-judgments-api.vercel.app/v1/judgments?bench=Y.V.%20CHANDRACHUD&limit=5"',
+      },
+    ],
+  },
+  {
+    id: 'finding-supreme-court-judgments-in-indian-languages',
+    shortTitle: 'Judgment Languages',
+    title: 'Finding Supreme Court Judgments Available in Indian Languages',
+    date: '2026-12-06',
+    readTime: '3 min read',
+    summary: 'Filter judgments by translation with language=HIN, KAN, TAM and other codes, and read available_languages on each record.',
+    sections: [
+      {
+        heading: 'Filter by language',
+        paragraphs: [
+          'available_languages lists the languages the source has for a judgment. Send one code at a time, such as language=HIN for Hindi or language=KAN for Kannada. An unknown code returns HTTP 404 with the valid codes.',
+        ],
+        code: 'curl -s "https://india-supreme-court-judgments-api.vercel.app/v1/judgments?language=KAN&year=2024&limit=5"',
+      },
+      {
+        heading: 'What the PDF link opens',
+        paragraphs: [
+          'source_url opens the English PDF. For a translation, search for the case on the official portal given in official_portal_url, using the neutral citation in case_id.',
+        ],
+        code: 'curl -s "https://india-supreme-court-judgments-api.vercel.app/v1/judgments/1973INSC91"',
+        responseSnippet: {
+          success: true,
+          data: {
+            nc_display: '1973INSC91',
+            case_id: '1973 INSC 91',
+            available_languages: ['ENG', 'HIN', 'MAR', 'PUN'],
+          },
+        },
+      },
+    ],
+  },
 ];

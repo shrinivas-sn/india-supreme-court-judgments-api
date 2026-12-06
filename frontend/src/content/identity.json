@@ -59,7 +59,7 @@
     "slug": "india-supreme-court-judgments",
     "name": "India Supreme Court Judgments API",
     "repo": "https://github.com/shrinivas-sn/india-supreme-court-judgments-api",
-    "portal": "",
+    "portal": "https://india-supreme-court-judgments-api.vercel.app",
     "sourceName": "Indian Supreme Court Judgments (AWS Open Data, Dattam Labs, from eCourts)",
     "sourceUrl": "https://registry.opendata.aws/indian-supreme-court-judgments/",
     "sourceLicense": "CC-BY-4.0",
