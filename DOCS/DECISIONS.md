@@ -37,3 +37,31 @@
   - `metadata/parquet/`: **77 objects** (one file per year `1950`–`2026`), **`46.36 MB`** total, pre-parsed columns (`title`, `petitioner`, `respondent`, `judge`, `author_judge`, `citation`, `case_id`, `cnr`, `decision_date`, `disposal_nature`, `court`, `available_languages`, `raw_html`, `path`, `nc_display`, `scraped_at`, `year`). Tested directly in Node 22 against `year=1950` (`43` rows) and `year=2024` (`782` rows).
   - `metadata/json/`: **43,596 individual objects**, **`221.07 MB`** total, requiring 44 paginated S3 list requests + 43,596 HTTP GETs and full HTML parsing for every field except `path`, `citation_year`, `nc_display`, `scraped_at`.
   - Still extract `case_number` and `bench_size` from the Parquet row's `raw_html` column, then discard `raw_html` from persisted API shards.
+
+## D-DESIGN — Endpoints, Storage, Search & Portal (2026-12-06 — Awaiting Owner Input 6)
+
+- **Approval state:** Pending owner design approval (`IDEA-LOG.md` remains `project-created` until Owner Input 6 approves this endpoint table & portal design).
+
+### Endpoints (`/v1`, CORS `*`, standard envelope `{ status, count, meta, data }`)
+
+| Method & Path | Query / Path Params | Behavior |
+|---|---|---|
+| `GET /health` | — | Health check (`{ status: "ok", ... }`) |
+| `GET /v1/judgments` | `q`, `year`, `from` (`YYYY-MM-DD`), `to` (`YYYY-MM-DD`), `bench`, `language`, `limit` (default `20`, max `100`), `offset` (default `0`) | Search & filter judgments across years `1950`–`2026`; returns `400` on invalid `year`, invalid `from`/`to`, or `limit > 100` |
+| `GET /v1/judgments/:id` | `:id` (`path` key e.g. `1950_1_15_25` or `nc_display` e.g. `1950INSC1`) | Returns full judgment metadata record (`404` if not found) |
+| `GET /v1/years` | — | Returns year-by-year judgment counts (`1950`–`2026`) |
+| `GET /v1/judges` | `q` (optional filter) | Returns distinct bench judge names with judgment counts |
+
+### Storage Choice (`D5`)
+- **Build-time SQLite-free JSON shards per year under `data/years/<YYYY>.json`** plus prebuilt compact metadata/index files under `data/`.
+- **Measured justification:** Stripped JSON averages `560` bytes/record (`year=1950`: `24,092 B` / `43` records) to `659` bytes/record (`year=2024`: `515,318 B` / `782` records). Across all `43,596` S3 metadata records, total committed shard size projects to **`23.3–27.4 MB`**, safely under the `< 50 MB` committed-JSON ceiling in `D5` (no Postgres needed). If growth crosses `50 MB`, switch to Postgres per Task 3.4 fallback.
+
+### Search & Record Shape
+- Case-insensitive substring matching over parties (`title`, `petitioner`, `respondent`) and case identifiers (`case_number`, `case_id`, `nc_display`), backed by a prebuilt lowercase search index generated at ingest time.
+- Every record carries:
+  - `source_url`: direct S3 official judgment PDF URL (`https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=<YYYY>/english/<path>_EN.pdf`)
+  - `attribution`: `"Data: Indian Supreme Court Judgments (Dattam Labs, AWS Open Data, CC-BY-4.0), from eCourts."`
+
+### Portal Pages (`CONVENTIONS.md`)
+- Prerendered static routes: `/`, `/docs`, `/playground`, `/guides`, `/status`, `/about` (`sync-identity.js`).
+- **Owner sign-off:** _Pending owner approval (`Owner input 6`)._
