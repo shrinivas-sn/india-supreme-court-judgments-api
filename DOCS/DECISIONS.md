@@ -29,3 +29,11 @@
   - `Probative Legal Marketing Data` (US filings)
   - `Padel Snipe` (European padel courts)
 - **Result:** `0` free, keyless public REST APIs covering Indian Supreme Court judgment metadata.
+
+## D-INGEST-FORMAT — Parquet vs JSON Input (2026-12-06)
+
+- **Decision:** Use **`metadata/parquet/` (`metadata.parquet` per year)** via **`hyparquet` (`v1.34.1`, `time.modified: 2026-12-03T07:22:56.828Z`) + `hyparquet-compressors` (`@dsnp/parquetjs` `v1.9.4`, `2026-10-04` also verified)**.
+- **Measured comparison (`DOCS/DATA-NOTES.md`):**
+  - `metadata/parquet/`: **77 objects** (one file per year `1950`–`2026`), **`46.36 MB`** total, pre-parsed columns (`title`, `petitioner`, `respondent`, `judge`, `author_judge`, `citation`, `case_id`, `cnr`, `decision_date`, `disposal_nature`, `court`, `available_languages`, `raw_html`, `path`, `nc_display`, `scraped_at`, `year`). Tested directly in Node 22 against `year=1950` (`43` rows) and `year=2024` (`782` rows).
+  - `metadata/json/`: **43,596 individual objects**, **`221.07 MB`** total, requiring 44 paginated S3 list requests + 43,596 HTTP GETs and full HTML parsing for every field except `path`, `citation_year`, `nc_display`, `scraped_at`.
+  - Still extract `case_number` and `bench_size` from the Parquet row's `raw_html` column, then discard `raw_html` from persisted API shards.
