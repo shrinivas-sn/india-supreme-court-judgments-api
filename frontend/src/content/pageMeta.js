@@ -3,9 +3,9 @@ import { GUIDES } from './guidesData.js';
 
 export const PAGE_META = {
   home: {
-    title: `India Supreme Court Judgments API | ${COUNTS.first_year}–${COUNTS.last_year} Metadata`,
+    title: `Supreme Court of India Judgments API — Free, ${COUNTS.first_year}–${COUNTS.last_year}`,
     description:
-      `Keyless REST API indexing ${COUNTS.judgments} Supreme Court of India judgment metadata records (${COUNTS.first_year}–${COUNTS.last_year}) with links to official judgment PDFs.`,
+      `Free, keyless API for Supreme Court of India judgments from ${COUNTS.first_year} to ${COUNTS.last_year}: search by party name, year, bench, judge and language, with official PDF links.`,
   },
   docs: {
     title: 'API Docs | India Supreme Court Judgments API',

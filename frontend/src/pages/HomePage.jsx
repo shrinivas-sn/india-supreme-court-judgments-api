@@ -52,7 +52,7 @@ export default function HomePage() {
   return (
     <div className="page-stack">
       <section className="card">
-        <h1>India Supreme Court Judgments API</h1>
+        <h1>Supreme Court of India Judgments API</h1>
         <p className="hero-lead">
           Keyless JSON REST API indexing {snapshot.meta.counts.judgments.toLocaleString('en-IN')} Supreme Court of India judgment metadata records across {snapshot.meta.counts.years} years (1950–2026) with direct links to official judgment PDFs. For reference only, not legal advice.
         </p>
