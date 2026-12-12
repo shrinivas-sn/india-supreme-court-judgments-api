@@ -15,6 +15,7 @@ test('SSR renders every public route and 404 without errors', async () => {
 
   for (const route of [
     '/',
+    '/judgment-search',
     '/docs',
     '/playground',
     '/guides',
@@ -29,4 +30,7 @@ test('SSR renders every public route and 404 without errors', async () => {
 
   const notFound = render('/nonexistent-route', 'https://india-supreme-court-judgments-api.vercel.app');
   assert.ok(notFound.includes('Page not found'));
+
+  const judgmentSearch = render('/judgment-search', 'https://india-supreme-court-judgments-api.vercel.app');
+  assert.ok(judgmentSearch.includes('Supreme Court of India judgment search'), '/judgment-search missing H1');
 });

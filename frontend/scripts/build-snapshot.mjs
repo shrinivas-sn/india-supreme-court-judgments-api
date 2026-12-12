@@ -58,6 +58,34 @@ mkdirSync(dirname(OUT_FILE), { recursive: true });
 writeFileSync(OUT_FILE, `${JSON.stringify(snapshot, null, 2)}\n`, 'utf8');
 console.log(`Wrote ${OUT_FILE} (${snapshot.judgments.length} judgments, ${snapshot.years.length} years).`);
 
+const summaryYears = [...years]
+  .sort((a, b) => b.year - a.year)
+  .map((y) => ({ year: y.year, count: y.count }));
+const langSet = new Set();
+for (const j of sample) {
+  for (const lang of j.available_languages || []) langSet.add(lang);
+}
+for (const r of recent) {
+  for (const lang of r.available_languages || []) langSet.add(lang);
+}
+const judgmentSearchData = {
+  counts: {
+    judgments: meta.counts.judgments,
+    years: meta.counts.years,
+    judges: meta.counts.judges,
+    first_year: Math.min(...years.map((y) => y.year)),
+    last_year: Math.max(...years.map((y) => y.year)),
+  },
+  years: summaryYears,
+  languages: [...langSet].sort(),
+  sample_judgments: sample,
+};
+writeFileSync(
+  join(dirname(OUT_FILE), 'judgment-search.json'),
+  `${JSON.stringify(judgmentSearchData, null, 2)}\n`,
+  'utf8',
+);
+
 // Totals used in page copy, so the text always matches the data it was built from.
 const COUNTS_FILE = join(dirname(OUT_FILE), 'counts.js');
 const copyCounts = {

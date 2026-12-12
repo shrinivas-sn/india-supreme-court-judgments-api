@@ -7,6 +7,11 @@ export const PAGE_META = {
     description:
       `Free, keyless API for Supreme Court of India judgments from ${COUNTS.first_year} to ${COUNTS.last_year}: search by party name, year, bench, judge and language, with official PDF links.`,
   },
+  judgmentSearch: {
+    title: 'Supreme Court Judgment Search — By Party Name or Year',
+    description:
+      'Search Supreme Court of India judgments by party name, words, year or date range, and open the official PDF. Free, no sign-up.',
+  },
   docs: {
     title: 'API Docs | India Supreme Court Judgments API',
     description:
@@ -41,6 +46,7 @@ export const PAGE_META = {
 
 export function metaForPath(pathname) {
   if (pathname === '/') return PAGE_META.home;
+  if (pathname === '/judgment-search') return PAGE_META.judgmentSearch;
   if (pathname === '/docs') return PAGE_META.docs;
   if (pathname === '/playground') return PAGE_META.playground;
   if (pathname === '/guides') return PAGE_META.guides;
