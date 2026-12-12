@@ -93,4 +93,37 @@ export const GUIDES = [
       },
     ],
   },
+  {
+    id: 'indian-kanoon-api-free-alternative',
+    shortTitle: 'Indian Kanoon API Alternative',
+    title: 'Indian Kanoon API vs a Free Supreme Court Judgments API',
+    seoTitle: 'Indian Kanoon API: Is It Free? A Keyless Alternative',
+    date: '2026-12-12',
+    readTime: '4 min read',
+    summary: `How Indian Kanoon API pricing and tokens work versus this free, keyless API covering ${COUNTS.judgments} Supreme Court metadata records (${COUNTS.first_year}–${COUNTS.last_year}).`,
+    sections: [
+      {
+        heading: 'How Indian Kanoon API access and pricing work',
+        paragraphs: [
+          'According to Indian Kanoon\'s official API documentation (https://api.indiankanoon.org/documentation/, checked 12/12/2026), api.indiankanoon.org requires an account and authentication via either a profile API token or RSA public-key request signing.',
+          'The service uses pre-paid per-request pricing: Rs 0.50 per search or original court copy, Rs 0.20 per full document, Rs 0.05 per fragment, and Rs 0.02 per metainfo call, with Rs 500 free trial credit at signup and optional Rs 10,000/month non-commercial grants upon manual approval.',
+        ],
+      },
+      {
+        heading: 'What this free, keyless Supreme Court API covers (and omits)',
+        paragraphs: [
+          `If you only need Supreme Court of India metadata and official PDF links, this API serves ${COUNTS.judgments} judgments across ${COUNTS.years} years (${COUNTS.first_year}–${COUNTS.last_year}) and ${COUNTS.judges} bench judges with zero authentication and CORS enabled.`,
+          'Be clear on scope: unlike Indian Kanoon, this API does NOT include High Courts or tribunals, full HTML judgment body search, or live pending case status. It exposes case titles, neutral citations, bench/coram judges, available languages, and links to official eCourts / AWS Open Data PDFs.',
+        ],
+        code: 'curl -s "https://india-supreme-court-judgments-api.vercel.app/v1/judgments?q=bharat&limit=5"',
+      },
+      {
+        heading: 'Choosing between the two',
+        paragraphs: [
+          'Choose Indian Kanoon API when you need full-text snippet search, statutory cross-references, or High Court and tribunal coverage. Choose GET /v1/judgments here when you need a free, keyless endpoint for Supreme Court case lookup by party name, neutral citation, year, date range, bench, or language.',
+        ],
+        code: 'curl -s "https://india-supreme-court-judgments-api.vercel.app/v1/judgments?year=2024&language=ENG&limit=5"',
+      },
+    ],
+  },
 ];

@@ -57,7 +57,7 @@ export function metaForPath(pathname) {
     const guide = GUIDES.find((g) => g.id === slug);
     if (guide) {
       return {
-        title: `${guide.shortTitle} | India Supreme Court Judgments API`,
+        title: guide.seoTitle || `${guide.shortTitle} | India Supreme Court Judgments API`,
         description: guide.summary,
         guide,
       };
