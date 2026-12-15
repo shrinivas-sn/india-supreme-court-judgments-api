@@ -457,12 +457,12 @@
       "dropped": 0
     },
     "metadata/parquet/year=2026/metadata.parquet": {
-      "etag": "\"21bbab4df76a58d66f6bce2cad35f69f\"",
-      "size": 299589,
-      "count": 263,
+      "etag": "\"aa66b6d0c4b9ea7134726a40cb6159fd\"",
+      "size": 313467,
+      "count": 277,
       "dropped": 0
     }
   },
   "dropped": 0,
-  "updated_at": "2026-12-06T17:35:47.854Z"
+  "updated_at": "2026-12-15T23:10:28.363Z"
 }
