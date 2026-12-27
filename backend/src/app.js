@@ -102,7 +102,7 @@ function createApp(options = {}) {
 
   v1.get('/judgments', (req, res) => {
     const result = service.getJudgments(req.query);
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
     sendOk(res, result.items, {
       count: result.items.length,
       total_matched: result.totalMatched,
@@ -112,19 +112,19 @@ function createApp(options = {}) {
 
   v1.get('/judgments/:id', (req, res) => {
     const item = service.getJudgmentById(req.params.id);
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
     sendOk(res, item, { count: 1 });
   });
 
   v1.get('/years', (req, res) => {
     const years = service.getYears();
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
     sendOk(res, years, { count: years.length });
   });
 
   v1.get('/judges', (req, res) => {
     const judges = service.getJudges(req.query);
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
     sendOk(res, judges, { count: judges.length });
   });
 
