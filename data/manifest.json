@@ -451,18 +451,18 @@
       "dropped": 0
     },
     "metadata/parquet/year=2025/metadata.parquet": {
-      "etag": "\"d04750e7d133734c395caa91db0b89b2\"",
-      "size": 969598,
-      "count": 897,
+      "etag": "\"1256c420e4904bf2c26caa8d8ae0df71\"",
+      "size": 1173699,
+      "count": 1075,
       "dropped": 0
     },
     "metadata/parquet/year=2026/metadata.parquet": {
-      "etag": "\"aa66b6d0c4b9ea7134726a40cb6159fd\"",
-      "size": 313467,
-      "count": 277,
+      "etag": "\"0f91bdb08fbd8e46266678988495a15b\"",
+      "size": 448308,
+      "count": 402,
       "dropped": 0
     }
   },
   "dropped": 0,
-  "updated_at": "2026-12-15T23:10:28.363Z"
+  "updated_at": "2027-01-01T11:08:01.691Z"
 }
